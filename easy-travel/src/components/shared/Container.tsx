@@ -4,7 +4,7 @@ interface ContainerProps {
 
 const Container: React.FC<ContainerProps> = ({ children }) => {
   return (
-    <div className='mx-auto w-full px-2 lg:w-11/12 lg:px-0 xl:w-4/5 2xl:w-4/5'>
+    <div className='mx-auto w-full px-2 lg:w-11/12 lg:px-0 xl:w-[70%]'>
       {children}
     </div>
   );

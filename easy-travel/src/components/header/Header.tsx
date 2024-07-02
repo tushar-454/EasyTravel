@@ -10,7 +10,7 @@ import Menu from './Menu';
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
-    <header className='border-b-2'>
+    <header className='sticky top-0 z-[999999] mt-5 border-b-2 backdrop-blur-lg'>
       <Container>
         <div className='relative flex items-center justify-between'>
           <Logo />
